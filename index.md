@@ -9,19 +9,16 @@ My name is Hang Su. I was born in Hunan, China, in July 1998 and grew up
 in Guangdong. I received my Ph.D. in Physics from Shanghai Jiao Tong
 University in June 2026, under the supervision of Prof. Yuan Yao.
 
-My research focuses on quantum many-body physics and condensed matter
-theory, particularly quantum magnetism, Lieb-Schultz-Mattis theorems,
-and topological phases. I am also interested in quantum information,
-open quantum systems, and quantum transport.
+My research focuses on quantum many-body physics and condensed matter theory, particularly quantum magnetism and topological phases. I combine analytical approaches with many-body numerical methods to investigate emergent quantum phenomena, with broader interests in quantum dynamics, spin transport, and open quantum systems.
 
 ---
 
 ## Research Interests
 
-- Quantum Magnetism and Quantum Monte Carlo Methods
-- Lieb-Schultz-Mattis Theorems and Topological Phases
+- Quantum Magnetism, Many-Body Physics, and Quantum Monte Carlo
+- Spin Dynamics, Quantum Transport, and Chirality
 - Quantum Information and Open Quantum Systems
-- Quantum Transport and Chiral Materials
+- Lieb-Schultz-Mattis Theorems, and Topological Phases
 
 ---
 
