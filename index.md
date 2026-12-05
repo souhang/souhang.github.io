@@ -33,7 +33,7 @@ School of Physics and Astronomy, Shanghai Jiao Tong University (SJTU)
 Advisor: Prof. Yuan Yao
 
 **B.S. in Physics** (2015–2020)  
-Zhiyuan Honor College, SJTU
+Zhiyuan Honor College, Shanghai Jiao Tong University
 
 ---
 
