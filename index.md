@@ -31,9 +31,12 @@ Advisor: Prof. Daniel Loss & Ji Zou
 **Ph.D. in Physics** (2020–2026)  
 School of Physics and Astronomy, Shanghai Jiao Tong University (SJTU)
 Advisor: Prof. Yuan Yao
+Dissertation: Many-body Gap and Twisting-operator Method in One-dimensional Quantum Spin Chains
 
 **B.S. in Physics** (2015–2020)  
 Zhiyuan Honor College, Shanghai Jiao Tong University
+Advisor: Prof. Canhua Liu
+Dissertation: Study on The Quantum Levitation Force of Superconductiing Materials
 
 ---
 
