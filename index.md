@@ -25,17 +25,17 @@ My research focuses on quantum many-body physics and condensed matter theory, pa
 ## Education
 
 **Post-Doctoral Fellow** (2026-present)  
-Physics Department & Quantum Center, King Fahd University of Petroleum and Minerals (KFUPM)  
+Physics Department & Quantum Center, King Fahd University of Petroleum and Minerals (KFUPM)<br>
 Advisor: Prof. Daniel Loss & Ji Zou  
 
 **Ph.D. in Physics** (2020–2026)  
-School of Physics and Astronomy, Shanghai Jiao Tong University (SJTU)
-Advisor: Prof. Yuan Yao
+School of Physics and Astronomy, Shanghai Jiao Tong University (SJTU)<br>
+Advisor: Prof. Yuan Yao <br>
 Dissertation: Many-body Gap and Twisting-operator Method in One-dimensional Quantum Spin Chains
 
 **B.S. in Physics** (2015–2020)  
-Zhiyuan Honor College, Shanghai Jiao Tong University
-Advisor: Prof. Canhua Liu
+Zhiyuan Honor College, Shanghai Jiao Tong University<br>
+Advisor: Prof. Canhua Liu<br>
 Dissertation: Study on The Quantum Levitation Force of Superconductiing Materials
 
 ---
