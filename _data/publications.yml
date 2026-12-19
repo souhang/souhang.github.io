@@ -1,4 +1,5 @@
 - year: 2020
+  sort_date: '2020-07-10'
   number: 0
   type: patent
   authors: 'Canhua Liu, <strong>Hang Su</strong>'
@@ -9,6 +10,7 @@
   url: 'https://patents.google.com/patent/CN108535103A/zh'
 
 - year: 2024
+  sort_date: '2024-06-18'
   authors: 'Emmanouil Grigoriou<sup>&#42;</sup>, Zhiyao Ning<sup>&#42;</sup>, <strong>Hang Su</strong>, Benjamin Löckler, Ming Li, Yoshitomo Kamiya<sup>†</sup>, Carlos Navarrete-Benlloch<sup>†</sup>'
   title: 'Coherent Pair Injection as a Route Towards the Enhancement of Supersolid Order in Many-Body Bosonic Models'
   journal: 'Phys. Rev. A'
@@ -18,6 +20,7 @@
   arxiv: '2312.03624'
 
 - year: 2024
+  sort_date: '2024-12-31'
   authors: '<strong>Hang Su</strong>, Yuan Yao<sup>†</sup>, Akira Furusaki'
   title: 'Exact Quantization of Topological Order Parameter in SU(<i>N</i>) Spin Models, <i>N</i>-ality Transformation and Ingappabilities'
   journal: 'Phys. Rev. Lett.'
@@ -27,6 +30,7 @@
   arxiv: '2406.05407'
 
 - year: 2025
+  sort_date: '2025-10-01'
   authors: '<strong>Hang Su</strong>, Tengzhou Zhang, Yuan Yao<sup>†</sup>, Akira Furusaki'
   title: 'Identification of Gapless Phases by Twisting Operator'
   journal: 'Phys. Rev. Lett.'
@@ -36,6 +40,7 @@
   arxiv: '2506.02496'
 
 - year: 2025
+  sort_date: '2025-10-15'
   authors: 'Tianwei Ouyang<sup>&#42;</sup>, <strong>Hang Su</strong><sup>&#42;</sup>, Wanning Zhang, Yingying Duan, Yuxi Fang<sup>†</sup>, Shunai Che<sup>†</sup>, Yizhou Liu<sup>†</sup>'
   title: 'Photomagnetic-Chiral Anisotropy Mediated by Chirality-Driven Asymmetric Spin Splitting'
   journal: 'Phys. Rev. Lett.'
@@ -45,6 +50,7 @@
   arxiv: '2506.13696'
 
 - year: 2026
+  sort_date: '2026-03-11'
   authors: 'Tianwei Ouyang, <strong>Hang Su</strong>, Shunai Che<sup>†</sup>, Yuxi Fang<sup>†</sup>'
   title: 'First-principles insight into helical distortion in chiral WSe<sub>2</sub> for promoting C–C coupling in CO<sub>2</sub> reduction'
   journal: 'Nano Research'
@@ -53,17 +59,20 @@
   url: 'https://www.sciopen.com/article/10.26599/NR.2026.94908369'
 
 - year: 2026
+  sort_date: '2026-07-23'
   authors: 'Hao Cheng, <strong>Hang Su</strong>, Yuan Yao<sup>†</sup>'
   title: 'Twisting-Operator Approach to Identifying Gaplessness in SU(<i>N</i>) Fermionic Systems'
   arxiv: '2607.19694'
 
 - year: 2027
+  sort_date: '2026-12-17'
   authors: 'Boliang Yu<sup>†</sup>, Ruixin Zhou, <strong>Hang Su</strong>'
   title: 'Observable Dependence and Rate Identifiability in False-Vacuum Decay of the Quantum Ising Chain'
   journal: 'J. Phys.: Condens. Matter (accepted)'
   arxiv: '2608.11339'
 
 - year: 2026
+  sort_date: '2026-11-24'
   authors: '<strong>Hang Su</strong><sup>†</sup>'
   title: 'Local Thermodynamic Reconstruction of Impurity Entropy'
   arxiv: '2611.32974'
