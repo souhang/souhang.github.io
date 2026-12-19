@@ -57,7 +57,8 @@ Thesis: *Study on the Quantum Levitation Force of Superconducting Materials*
   {{ group.name }}
 </h3>
 
-{% for paper in group.items reversed %}
+{% assign sorted_papers = group.items | sort: "sort_date" | reverse %}
+{% for paper in sorted_papers %}
 
 <div style="display: grid; grid-template-columns: 2.2em minmax(0, 1fr); gap: 4px; margin-bottom: 12px; line-height: 1.5;">
 
