@@ -15,7 +15,7 @@ My research focuses on quantum many-body physics and condensed matter theory, pa
 
 ## Research Interests
 
-<ul style="padding-left: 1.2em;">
+<ul style="padding-left: 0.5em;">
   <li>Quantum Magnetism, Many-Body Physics, and Quantum Monte Carlo</li>
   <li>Spin Dynamics, Quantum Transport, and Chirality</li>
   <li>Quantum Information and Open Quantum Systems</li>
