@@ -73,7 +73,7 @@ Thesis: *Study on the Quantum Levitation Force of Superconducting Materials*
 
   <div>
     {{ paper.authors }}<br>
-    {{ paper.title }}<br>
+    <em>{{ paper.title }}</em><br>
 
     {% if paper.type == "patent" %}
 
