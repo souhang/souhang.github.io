@@ -49,7 +49,7 @@ Thesis: *Study on the Quantum Levitation Force of Superconducting Materials*
 <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px;">
   <h2 id="publications" style="margin-bottom: 0;">Publications</h2>
   <small style="color: #777; font-weight: normal;">
-    &#42; Equal contribution. &nbsp; † Corresponding authors.
+    &#42; Equal contribution &nbsp; † Corresponding author
   </small>
 </div>
 
