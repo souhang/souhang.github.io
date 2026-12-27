@@ -49,6 +49,7 @@ Thesis: *Study on the Quantum Levitation Force of Superconducting Materials*
 ## Publications
 
 <div class="publications" markdown="0">
+<small>&#42; Equal contribution. † Corresponding authors.</small>
 {% assign manual_number_count = site.data.publications | where_exp: "paper", "paper.number != nil" | size %}
 {% assign auto_number = site.data.publications.size | minus: manual_number_count %}
 {% assign year_groups = site.data.publications | group_by: "year" | sort: "name" | reverse %}
@@ -101,8 +102,6 @@ Thesis: *Study on the Quantum Levitation Force of Superconducting Materials*
 </div>
 {% endfor %}
 {% endfor %}
-
-<small>&#42; Equal contribution. † Corresponding authors.</small>
 </div>
 
 ---
@@ -113,15 +112,15 @@ Thesis: *Study on the Quantum Levitation Force of Superconducting Materials*
 
 *Twisting-Operator Methods in One-Dimensional Spin Chains*
 
-- The University of Tokyo, Japan (Jul. 2026), hosted by Prof. Naoki Kawashima
-- Zhejiang Sci-Tech University, China (Jun. 2026), hosted by Prof. Tiancheng Yi
-- Nanjing University, China (Jun. 2026), hosted by Prof. Rui Wang
+- The University of Tokyo, Japan (Jul. 2026) — Prof. Naoki Kawashima
+- Zhejiang Sci-Tech University, China (Jun. 2026) — Prof. Tiancheng Yi
+- Nanjing University, China (Jun. 2026) — Prof. Rui Wang
 
 ### Conference Presentations
 
-- **Poster**, Chinese Physics Society Fall Meeting, Harbin, China (Sep. 2025)
-- **Lightning Talk**, 2nd Quantum Computation meets Quantum Many-body Conference, Shanghai, China (Jun. 2025)
-- **Poster**, APS March Meeting, Anaheim, USA (Mar. 2025)
+- **Poster**, *Chinese Physics Society Fall Meeting*, Harbin, China (Sep. 2025)
+- **Lightning Talk**, *2nd Quantum Computation meets Quantum Many-body Conference*, Shanghai, China (Jun. 2025)
+- **Poster**, *APS March Meeting*, Anaheim, USA (Mar. 2025)
 
 ---
 
@@ -135,7 +134,7 @@ Research: *Twisting-Operator Methods in Two-Dimensional Quantum Spin Systems*
 **Summer Research Internship** (Jul. 2018 – Sep. 2018)<br>
 The University of Tokyo, Japan<br>
 Advisor: Prof. Shuji Hasegawa<br>
-Research: *Electronic Transport Properties of SnSe<sub>2</sub>*
+Research: *Molecular Beam Epitaxy and Electronic Transport Properties of SnSe<sub>2</sub> Thin Films on Silicon Substrates*
 
 **Quantum Information Summer School** (Aug. 2017)<br>
 University of Oxford, United Kingdom
