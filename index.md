@@ -24,22 +24,22 @@ My research focuses on quantum many-body physics and condensed matter theory, pa
 
 ---
 
-## Employment
+## Academic Appointments
 
-**Postdoctoral Fellow** (2026–present)<br>
-Department of Physics & Quantum Center, King Fahd University of Petroleum & Minerals (KFUPM)<br>
+**Postdoctoral Fellow** (Sep. 2026 – Present)<br>
+Physics Department & Quantum Center, King Fahd University of Petroleum and Minerals (KFUPM)<br>
 Advisors: Prof. Daniel Loss and Prof. Ji Zou
 
 ---
 
 ## Education
 
-**Ph.D. in Physics** (2020–2026)<br>
+**Ph.D. in Physics** (Sep. 2020 – Jun. 2026)<br>
 School of Physics and Astronomy, Shanghai Jiao Tong University (SJTU)<br>
 Advisor: Prof. Yuan Yao<br>
 Dissertation: *Many-Body Gap and Twisting-Operator Method in One-Dimensional Quantum Spin Chains*
 
-**B.S. in Physics** (2015–2020)<br>
+**B.S. in Physics** (Sep. 2015 – Jun. 2020)<br>
 Zhiyuan Honor College, Shanghai Jiao Tong University (SJTU)<br>
 Advisor: Prof. Canhua Liu<br>
 Thesis: *Study on the Quantum Levitation Force of Superconducting Materials*
@@ -104,3 +104,38 @@ Thesis: *Study on the Quantum Levitation Force of Superconducting Materials*
 
 <small>&#42; Equal contribution. † Corresponding authors.</small>
 </div>
+
+---
+
+## Selected Presentations
+
+### Invited Seminars
+
+*Twisting-Operator Methods in One-Dimensional Spin Chains*
+
+- The University of Tokyo, Japan (Jul. 2026), hosted by Prof. Naoki Kawashima
+- Zhejiang Sci-Tech University, China (Jun. 2026), hosted by Prof. Tiancheng Yi
+- Nanjing University, China (Jun. 2026), hosted by Prof. Rui Wang
+
+### Conference Presentations
+
+- **Poster**, Chinese Physics Society Fall Meeting, Harbin, China (Sep. 2025)
+- **Lightning Talk**, 2nd Quantum Computation meets Quantum Many-body Conference, Shanghai, China (Jun. 2025)
+- **Poster**, APS March Meeting, Anaheim, USA (Mar. 2025)
+
+---
+
+## Academic Visits
+
+**Research Visit** (Jul. 2026)<br>
+The University of Tokyo, Japan<br>
+Host: Prof. Naoki Kawashima<br>
+Research: *Twisting-Operator Methods in Two-Dimensional Quantum Spin Systems*
+
+**Summer Research Internship** (Jul. 2018 – Sep. 2018)<br>
+The University of Tokyo, Japan<br>
+Advisor: Prof. Shuji Hasegawa<br>
+Research: *Electronic Transport Properties of SnSe<sub>2</sub>*
+
+**Quantum Information Summer School** (Aug. 2017)<br>
+University of Oxford, United Kingdom
