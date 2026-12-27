@@ -46,10 +46,14 @@ Thesis: *Study on the Quantum Levitation Force of Superconducting Materials*
 
 ---
 
-## Publications
+<div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px;">
+  <h2 id="publications" style="margin-bottom: 0;">Publications</h2>
+  <small style="color: #777; font-weight: normal;">
+    &#42; Equal contribution. &nbsp; † Corresponding authors.
+  </small>
+</div>
 
 <div class="publications" markdown="0">
-<small>&#42; Equal contribution. † Corresponding authors.</small>
 {% assign manual_number_count = site.data.publications | where_exp: "paper", "paper.number != nil" | size %}
 {% assign auto_number = site.data.publications.size | minus: manual_number_count %}
 {% assign year_groups = site.data.publications | group_by: "year" | sort: "name" | reverse %}
