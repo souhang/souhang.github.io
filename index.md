@@ -112,29 +112,38 @@ Thesis: *Study on the Quantum Levitation Force of Superconducting Materials*
 
 ## Selected Presentations
 
-### Invited Seminars
+<h3 style="margin-bottom: 8px;">Invited Seminars</h3>
 
-*Twisting-Operator Methods in One-Dimensional Spin Chains*
-- The University of Tokyo, Japan (Jul. 2026) — Prof. Naoki Kawashima
-- Zhejiang Sci-Tech University, China (Jun. 2026) — Prof. Tiancheng Yi
-- Nanjing University, China (Jun. 2026) — Prof. Rui Wang
+<div style="margin-bottom: 4px;">
+  <i>Twisting-Operator Methods in One-Dimensional Spin Chains</i>
+</div>
 
-### Conference Presentations
+<ul style="padding-left: 1.2em; margin-top: 0; margin-bottom: 20px;">
+  <li>The University of Tokyo, Japan (Jul. 2026) — Prof. Naoki Kawashima</li>
+  <li>Zhejiang Sci-Tech University, China (Jun. 2026) — Prof. Tiancheng Yi</li>
+  <li>Nanjing University, China (Jun. 2026) — Prof. Rui Wang</li>
+</ul>
 
-- **Poster**, *Chinese Physics Society Fall Meeting*, Harbin, China (Sep. 2025)
-- **Lightning Talk**, *2nd Quantum Computation meets Quantum Many-body Conference*, Shanghai, China (Jun. 2025)
-- **Poster**, *APS March Meeting*, Anaheim, USA (Mar. 2025)
+<h3 style="margin-bottom: 8px;">Conference Presentations</h3>
+
+<ul style="padding-left: 1.2em; margin-top: 0; margin-bottom: 20px;">
+  <li><strong>Poster</strong>, <i>Chinese Physics Society Fall Meeting</i>, Harbin, China (Sep. 2025)</li>
+  <li><strong>Lightning Talk</strong>, <i>2nd Quantum Computation meets Quantum Many-body Conference</i>, Shanghai, China (Jun. 2025)</li>
+  <li><strong>Poster</strong>, <i>APS March Meeting</i>, Anaheim, USA (Mar. 2025)</li>
+</ul>
+
+---
 
 ---
 
 ## Academic Visits
 
 **Research Visit** (Jul. 2026)<br>
-The University of Tokyo, Japan - Host: Prof. Naoki Kawashima<br>
-Research: *Twisting-Operator Methods in Two-Dimensional Quantum Spin Systems*
+The University of Tokyo, Japan — Host: Prof. Naoki Kawashima<br>
+Research: *Twisting Operators in Two-Dimensional Quantum Magnets*
 
 **Summer Research Internship** (Jul. 2018 – Sep. 2018)<br>
-The University of Tokyo, Japan - Advisor: Prof. Shuji Hasegawa<br>
+The University of Tokyo, Japan — Advisor: Prof. Shuji Hasegawa<br>
 Research: *Molecular Beam Epitaxy and Electronic Transport Properties of SnSe<sub>2</sub> Thin Films on Silicon Substrates*
 
 **Quantum Information Summer School** (Aug. 2017)<br>
