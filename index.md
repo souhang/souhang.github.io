@@ -115,7 +115,6 @@ Thesis: *Study on the Quantum Levitation Force of Superconducting Materials*
 ### Invited Seminars
 
 *Twisting-Operator Methods in One-Dimensional Spin Chains*
-
 - The University of Tokyo, Japan (Jul. 2026) — Prof. Naoki Kawashima
 - Zhejiang Sci-Tech University, China (Jun. 2026) — Prof. Tiancheng Yi
 - Nanjing University, China (Jun. 2026) — Prof. Rui Wang
@@ -131,13 +130,11 @@ Thesis: *Study on the Quantum Levitation Force of Superconducting Materials*
 ## Academic Visits
 
 **Research Visit** (Jul. 2026)<br>
-The University of Tokyo, Japan<br>
-Host: Prof. Naoki Kawashima<br>
+The University of Tokyo, Japan - Host: Prof. Naoki Kawashima<br>
 Research: *Twisting-Operator Methods in Two-Dimensional Quantum Spin Systems*
 
 **Summer Research Internship** (Jul. 2018 – Sep. 2018)<br>
-The University of Tokyo, Japan<br>
-Advisor: Prof. Shuji Hasegawa<br>
+The University of Tokyo, Japan - Advisor: Prof. Shuji Hasegawa<br>
 Research: *Molecular Beam Epitaxy and Electronic Transport Properties of SnSe<sub>2</sub> Thin Films on Silicon Substrates*
 
 **Quantum Information Summer School** (Aug. 2017)<br>
