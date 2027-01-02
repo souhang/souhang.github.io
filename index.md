@@ -134,8 +134,6 @@ Thesis: *Study on the Quantum Levitation Force of Superconducting Materials*
 
 ---
 
----
-
 ## Academic Visits
 
 **Research Visit** (Jul. 2026)<br>
